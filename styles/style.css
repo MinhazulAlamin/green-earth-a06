@@ -1,0 +1,12 @@
+ul{
+    list-style-type: disc;
+}
+
+.active{
+    background-color: #15803D;
+    color: white;
+}
+
+/* #footer-txt{
+    text-align: center;
+} */
